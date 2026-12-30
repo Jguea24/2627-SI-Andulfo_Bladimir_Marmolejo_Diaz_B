@@ -144,3 +144,30 @@ La transferencia de R18 traslada la operación técnica, pero la organización s
 El protocolo, la charla inicial y la inspección usan tiempo del personal y no suman costo. El alojamiento gestionado de R18 se cotizará antes de contratarlo y, en principio, se cubriría con la reserva de USD 1.200.
 
 Los plazos indican cuándo debe estar completa la medida principal. Tras cada horizonte se revisan P e I para estimar el riesgo residual.
+
+## 3.5. Justificación de la valoración y riesgo residual
+
+El riesgo residual es el que se estima que queda después de aplicar el tratamiento. Es ⚪ juicio del analista: debe revisarse al terminar cada horizonte.
+
+| ID | Probabilidad y motivo | Impacto y motivo | Nivel actual | Residual estimado (P × I) |
+|---|---|---|---|---|
+| R01 | 4: El phishing es frecuente y no hay segundo factor | 5: El directorio abre los demás sistemas | 20 | 2 × 5 = 10 (Alto) |
+| R02 | 4: Portal expuesto a internet sin WAF ni DMZ | 4: Expone datos de abonados | 16 | 2 × 4 = 8 (Moderado) |
+| R03 | 3: Hay roles por cargo, pero sin revisión de privilegios | 4: Daño legal por datos personales | 12 | 2 × 4 = 8 (Moderado) |
+| R04 | 2: Requiere un usuario interno con intención | 4: Pérdidas económicas y reclamos | 8 | 2 × 3 = 6 (Moderado) |
+| R05 | 4: Antivirus básico y parches sin proceso | 5: Detiene clientes y facturación | 20 | 2 × 4 = 8 (Moderado) |
+| R06 | 3: La copia existe, pero sin aislar ni probar | 5: Sin copias no hay recuperación | 15 | 2 × 3 = 6 (Moderado) |
+| R07 | 3: Hay gestor protegido, pero sin segundo factor | 5: Control de la infraestructura | 15 | 2 × 5 = 10 (Alto) |
+| R08 | 3: Firewall sin revisión formal de reglas | 5: Caída o intrusión en el perímetro | 15 | 2 × 4 = 8 (Moderado) |
+| R09 | 4: Red expuesta a cortes y daños físicos | 4: Abonados sin servicio | 16 | 3 × 3 = 9 (Moderado) |
+| R10 | 2: Ocurriría tras una intrusión previa | 4: Se pierde la trazabilidad | 8 | 2 × 2 = 4 (Bajo) |
+| R11 | 5: El correo fraudulento llega de forma continua | 3: Afecta a un área o grupo de abonados | 15 | 3 × 3 = 9 (Moderado) |
+| R12 | 4: El trabajo en campo favorece pérdidas | 2: Afecta un equipo y sus órdenes | 8 | 4 × 1 = 4 (Bajo) |
+| R13 | 2: Requiere estar cerca de las oficinas | 3: Captura de tráfico de un área | 6 | 2 × 3 = 6 (Moderado) |
+| R14 | 4: El error humano ocurre varias veces al año | 3: Afecta a un grupo de abonados | 12 | 3 × 2 = 6 (Moderado) |
+| R15 | 4: Los bots buscan claves de fábrica | 3: Afecta a un grupo de abonados | 12 | 2 × 3 = 6 (Moderado) |
+| R16 | 4: Los usuarios pueden instalar programas | 3: Afecta equipos de un área | 12 | 2 × 3 = 6 (Moderado) |
+| R17 | 4: No se verifica la identidad del solicitante | 3: Cambios indebidos a abonados | 12 | 2 × 3 = 6 (Moderado) |
+| R18 | 2: Sitio informativo de baja exposición al daño | 2: Daño de imagen que se corrige pronto | 4 | 1 × 2 = 2 (Bajo) |
+
+Con el tratamiento, los riesgos críticos pasarían de 4 a 0. El residual quedaría en 2 altos, 13 moderados y 3 bajos. R01 y R07 seguirían en nivel alto porque su impacto no disminuye con un segundo factor, así que necesitan seguimiento. R13 no cambia porque se acepta.

@@ -12,10 +12,9 @@
 | Práctica | N.° 1, prácticas experimentales de escritorio |
 | Duración | 32 horas en total; este avance corresponde a 10 horas planificadas |
 | Alcance del avance | Actividades 1, 2 y 3 (semanas 1 a 5) |
-| Estudiante(s) | Andulfo Bladimir Marmolejo Díaz [confirmar nombre e integrantes] |
-| Docente | [completar] |
-| Periodo académico | [completar] |
-| Fecha de entrega | [completar] |
+| Estudiante(s) | Andulfo Bladimir Marmolejo Díaz (Paralelo B) |
+| Docente | Ing. Edwin Gustavo Fernández Sánchez, Mgs. |
+| Fecha del informe | 29 de diciembre de 2026 |
 | Organización de estudio | BRITEL (escenario de seguridad hipotético) |
 
 ## 2. Introducción
@@ -319,7 +318,7 @@ Define los requisitos del sistema de gestión de seguridad de la información (S
 | Responder (RS) | RS.MA-01 | Ejecución del plan de respuesta | Gestión de incidentes |
 | Recuperar (RC) | RC.RP-01, RC.RP-03 | Recuperación y verificación de respaldos antes de restaurar | Prueba de restauración |
 
-##### CIS Controls v8, grupo de implementación 1 (IG1)
+##### CIS Controls v8.1, grupo de implementación 1 (IG1)
 
 IG1 reúne la higiene básica de ciberseguridad y es el punto de partida adecuado para una organización de este tamaño (⚪).
 
@@ -384,6 +383,12 @@ Las amenazas, vulnerabilidades e impactos son supuestos del caso. No son hallazg
 | R10 | ACT-05 Servidor de monitoreo | Borrado de rastros tras una intrusión | Administradores con acceso total a los registros | I: se pierde la trazabilidad | 8.15, 8.2 / 8.1, 8.3 | PR.PS-04 | 🟣 |
 | R11 | ACT-17 Correo y ofimática | Suplantación y fraude por correo | Sin segundo factor ni concienciación formal | C, I: engaño a personal o abonados | 8.5, 6.3 / 6.3, 14.1 | PR.AT-01, PR.AA-03 | 🟣 |
 | R12 | ACT-16 Teléfonos y tabletas | Pérdida o robo en campo | Sin gestión de dispositivos (CA-09) | C: exposición de órdenes de trabajo | 8.1, 8.24 / 4.1, 5.2 | PR.DS-01 | 🟣 |
+| R13 | ACT-15 Wi-Fi corporativa y de invitados | Interceptación o punto de acceso falso | Clave WPA2 compartida por el personal | C: captura de tráfico | 8.20, 8.22, 8.24 / 4.2 | PR.DS-02, PR.IR-01 | 🟣 |
+| R14 | ACT-06 BD de clientes y contratos | Borrado o envío erróneo de datos | Sin confirmación en cambios ni envíos masivos | I, C: pérdida o exposición de datos | 6.3, 8.13 / 11.2, 14.1 | PR.AT-01, PR.DS-11 | 🟣 |
+| R15 | ACT-02 Equipos en el cliente | Toma de control por un bot | Claves de fábrica y administración remota expuesta | I, D: equipos comprometidos | 8.9, 8.20 / 4.6, 4.7 | PR.PS-01, PR.AA-01 | 🟢🟣 |
+| R16 | ACT-01 Estaciones de trabajo | Malware por descargas o memorias USB | Antivirus básico y usuarios que instalan programas | I, D: equipos afectados | 8.7, 8.1 / 10.1 | DE.CM-09 | 🟣 |
+| R17 | ACT-19 Canal de mensajería de atención | Suplantación de un abonado | Sin procedimiento para verificar la identidad | C, I: cambios no autorizados | 6.3, 5.34 / 14.1 | PR.AT-01 | 🟢🟣 |
+| R18 | ACT-08 Sitio web institucional | Alteración de la página | Actualizaciones sin responsable definido | I: daño a la imagen | 8.8, 8.13 / 7.3, 11.2 | PR.PS-02 | 🟢🟣 |
 
 #### Justificación de controles prioritarios
 
@@ -540,13 +545,41 @@ El protocolo, la charla inicial y la inspección usan tiempo del personal y no s
 
 Los plazos indican cuándo debe estar completa la medida principal. Tras cada horizonte se revisan P e I para estimar el riesgo residual.
 
+#### 3.5. Justificación de la valoración y riesgo residual
+
+El riesgo residual es el que se estima que queda después de aplicar el tratamiento. Es ⚪ juicio del analista: debe revisarse al terminar cada horizonte.
+
+| ID | Probabilidad y motivo | Impacto y motivo | Nivel actual | Residual estimado (P × I) |
+|---|---|---|---|---|
+| R01 | 4: El phishing es frecuente y no hay segundo factor | 5: El directorio abre los demás sistemas | 20 | 2 × 5 = 10 (Alto) |
+| R02 | 4: Portal expuesto a internet sin WAF ni DMZ | 4: Expone datos de abonados | 16 | 2 × 4 = 8 (Moderado) |
+| R03 | 3: Hay roles por cargo, pero sin revisión de privilegios | 4: Daño legal por datos personales | 12 | 2 × 4 = 8 (Moderado) |
+| R04 | 2: Requiere un usuario interno con intención | 4: Pérdidas económicas y reclamos | 8 | 2 × 3 = 6 (Moderado) |
+| R05 | 4: Antivirus básico y parches sin proceso | 5: Detiene clientes y facturación | 20 | 2 × 4 = 8 (Moderado) |
+| R06 | 3: La copia existe, pero sin aislar ni probar | 5: Sin copias no hay recuperación | 15 | 2 × 3 = 6 (Moderado) |
+| R07 | 3: Hay gestor protegido, pero sin segundo factor | 5: Control de la infraestructura | 15 | 2 × 5 = 10 (Alto) |
+| R08 | 3: Firewall sin revisión formal de reglas | 5: Caída o intrusión en el perímetro | 15 | 2 × 4 = 8 (Moderado) |
+| R09 | 4: Red expuesta a cortes y daños físicos | 4: Abonados sin servicio | 16 | 3 × 3 = 9 (Moderado) |
+| R10 | 2: Ocurriría tras una intrusión previa | 4: Se pierde la trazabilidad | 8 | 2 × 2 = 4 (Bajo) |
+| R11 | 5: El correo fraudulento llega de forma continua | 3: Afecta a un área o grupo de abonados | 15 | 3 × 3 = 9 (Moderado) |
+| R12 | 4: El trabajo en campo favorece pérdidas | 2: Afecta un equipo y sus órdenes | 8 | 4 × 1 = 4 (Bajo) |
+| R13 | 2: Requiere estar cerca de las oficinas | 3: Captura de tráfico de un área | 6 | 2 × 3 = 6 (Moderado) |
+| R14 | 4: El error humano ocurre varias veces al año | 3: Afecta a un grupo de abonados | 12 | 3 × 2 = 6 (Moderado) |
+| R15 | 4: Los bots buscan claves de fábrica | 3: Afecta a un grupo de abonados | 12 | 2 × 3 = 6 (Moderado) |
+| R16 | 4: Los usuarios pueden instalar programas | 3: Afecta equipos de un área | 12 | 2 × 3 = 6 (Moderado) |
+| R17 | 4: No se verifica la identidad del solicitante | 3: Cambios indebidos a abonados | 12 | 2 × 3 = 6 (Moderado) |
+| R18 | 2: Sitio informativo de baja exposición al daño | 2: Daño de imagen que se corrige pronto | 4 | 1 × 2 = 2 (Bajo) |
+
+Con el tratamiento, los riesgos críticos pasarían de 4 a 0. El residual quedaría en 2 altos, 13 moderados y 3 bajos. R01 y R07 seguirían en nivel alto porque su impacto no disminuye con un segundo factor, así que necesitan seguimiento. R13 no cambia porque se acepta.
+
 ## 6. Conclusiones parciales
 
 1. Se caracterizó a BRITEL con sus datos públicos y un escenario supuesto de 60 colaboradores y se inventariaron 19 activos en las nueve categorías exigidas. Nueve son críticos; entre ellos, el directorio y autenticación obtiene la valoración máxima porque su compromiso abriría el acceso a los demás sistemas.
 2. Los cuatro estándares se complementan: ISO/IEC 27001 aporta la gestión, ISO/IEC 27002 los controles, NIST CSF 2.0 los resultados esperados y CIS IG1 un punto de partida acorde con los recursos de la organización.
 3. La matriz registra 18 riesgos: 4 críticos, 9 altos, 4 moderados y 1 bajo. Los críticos se relacionan con el robo de credenciales, el portal de clientes, el ransomware y la continuidad de la red de acceso.
 4. Varias reducciones de riesgo no requieren grandes inversiones. El segundo factor, la copia aislada con restauración probada y el cambio de configuraciones de fábrica se planifican en los primeros 30 días.
-5. Las diez medidas suman USD 10.800 frente a un presupuesto supuesto de USD 12.000. Los costos, probabilidades e impactos son estimaciones académicas y deberían contrastarse antes de aplicarse a un entorno real.
+5. Con el tratamiento propuesto se estima que no quedarían riesgos críticos; el robo de credenciales y el uso de credenciales administrativas seguirían en nivel alto y requieren seguimiento.
+6. Las diez medidas suman USD 10.800 frente a un presupuesto supuesto de USD 12.000. Los costos, probabilidades e impactos son estimaciones académicas y deberían contrastarse antes de aplicarse a un entorno real.
 
 Estas conclusiones son parciales. El análisis de la aplicación web, la base de datos, las redes y el tráfico se desarrollará en los siguientes avances.
 
@@ -599,3 +632,4 @@ Verizon. (2026). *2026 data breach investigations report*. https://www.verizon.c
 | C | Diagrama en imagen | [PNG](../evidencias/03_diagrama_general_entorno_inicial.png) · [JPG](../evidencias/03_diagrama_general_entorno_inicial.jpg) |
 | D | Registro de procedencia de datos | [05_registro_procedencia_datos.md](../evidencias/05_registro_procedencia_datos.md) |
 | E | Guía de la práctica | [Guia_Practicas_01_Seguridad_Informatica.pdf](../../../guia/Guia_Practicas_01_Seguridad_Informatica.pdf) |
+| F | Video de exposición | [PEGAR ENLACE] |

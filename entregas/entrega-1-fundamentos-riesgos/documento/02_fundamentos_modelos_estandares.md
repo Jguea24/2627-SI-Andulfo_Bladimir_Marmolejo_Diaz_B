@@ -89,7 +89,7 @@ Define los requisitos del sistema de gestión de seguridad de la información (S
 | Responder (RS) | RS.MA-01 | Ejecución del plan de respuesta | Gestión de incidentes |
 | Recuperar (RC) | RC.RP-01, RC.RP-03 | Recuperación y verificación de respaldos antes de restaurar | Prueba de restauración |
 
-### CIS Controls v8, grupo de implementación 1 (IG1)
+### CIS Controls v8.1, grupo de implementación 1 (IG1)
 
 IG1 reúne la higiene básica de ciberseguridad y es el punto de partida adecuado para una organización de este tamaño (⚪).
 
@@ -154,6 +154,12 @@ Las amenazas, vulnerabilidades e impactos son supuestos del caso. No son hallazg
 | R10 | ACT-05 Servidor de monitoreo | Borrado de rastros tras una intrusión | Administradores con acceso total a los registros | I: se pierde la trazabilidad | 8.15, 8.2 / 8.1, 8.3 | PR.PS-04 | 🟣 |
 | R11 | ACT-17 Correo y ofimática | Suplantación y fraude por correo | Sin segundo factor ni concienciación formal | C, I: engaño a personal o abonados | 8.5, 6.3 / 6.3, 14.1 | PR.AT-01, PR.AA-03 | 🟣 |
 | R12 | ACT-16 Teléfonos y tabletas | Pérdida o robo en campo | Sin gestión de dispositivos (CA-09) | C: exposición de órdenes de trabajo | 8.1, 8.24 / 4.1, 5.2 | PR.DS-01 | 🟣 |
+| R13 | ACT-15 Wi-Fi corporativa y de invitados | Interceptación o punto de acceso falso | Clave WPA2 compartida por el personal | C: captura de tráfico | 8.20, 8.22, 8.24 / 4.2 | PR.DS-02, PR.IR-01 | 🟣 |
+| R14 | ACT-06 BD de clientes y contratos | Borrado o envío erróneo de datos | Sin confirmación en cambios ni envíos masivos | I, C: pérdida o exposición de datos | 6.3, 8.13 / 11.2, 14.1 | PR.AT-01, PR.DS-11 | 🟣 |
+| R15 | ACT-02 Equipos en el cliente | Toma de control por un bot | Claves de fábrica y administración remota expuesta | I, D: equipos comprometidos | 8.9, 8.20 / 4.6, 4.7 | PR.PS-01, PR.AA-01 | 🟢🟣 |
+| R16 | ACT-01 Estaciones de trabajo | Malware por descargas o memorias USB | Antivirus básico y usuarios que instalan programas | I, D: equipos afectados | 8.7, 8.1 / 10.1 | DE.CM-09 | 🟣 |
+| R17 | ACT-19 Canal de mensajería de atención | Suplantación de un abonado | Sin procedimiento para verificar la identidad | C, I: cambios no autorizados | 6.3, 5.34 / 14.1 | PR.AT-01 | 🟢🟣 |
+| R18 | ACT-08 Sitio web institucional | Alteración de la página | Actualizaciones sin responsable definido | I: daño a la imagen | 8.8, 8.13 / 7.3, 11.2 | PR.PS-02 | 🟢🟣 |
 
 ## Justificación de controles prioritarios
 

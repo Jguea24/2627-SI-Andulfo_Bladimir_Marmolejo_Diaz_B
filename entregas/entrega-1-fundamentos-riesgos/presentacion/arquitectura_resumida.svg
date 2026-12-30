@@ -34,4 +34,6 @@
 <rect x="30" y="420" width="340" height="65" rx="12" fill="#f8cecc" stroke="#b85450" stroke-width="2" stroke-dasharray="7 5"/>
 <text x="200.0" y="445.5" font-weight="600">Faltan: MFA, DMZ, EDR</text>
 <text x="200.0" y="475.5" font-size="20">alertas y plan de incidentes</text>
+<text x="960" y="460" font-size="19" fill="#991b1b">Escenario hipotético.</text>
+<text x="960" y="486" font-size="19" fill="#991b1b">No es la red real de BRITEL.</text>
 </svg>
