@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="entorno" name="Entorno inicial">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1600" pageHeight="1240" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" value="&lt;b&gt;BRITEL - Escenario hipotético de seguridad (diagrama general)&lt;/b&gt;&lt;br&gt;Modelo académico, no representa la red real de BRITEL" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="900" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ext" value="Exterior" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1500" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="abo" value="🟣 Abonados (aprox. 6.000)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="ext">
+          <mxGeometry x="15" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="web" value="🟢🟣 Sitio web institucional&lt;br&gt;✅ HTTPS" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="ext">
+          <mxGeometry x="311" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msg" value="🟢🟣 Canal de mensajería de atención" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="ext">
+          <mxGeometry x="607" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nube" value="🟣 Nube: correo, ofimática y respaldos&lt;br&gt;✅ Copia de respaldo" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="ext">
+          <mxGeometry x="903" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="net" value="🟣 Internet" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="ext">
+          <mxGeometry x="1199" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="per" value="Perímetro - sede principal" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="1500" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="fw" value="🟣 ✅ Enrutador de borde y firewall" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="per">
+          <mxGeometry x="15" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nodmz" value="❌ Sin DMZ" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="per">
+          <mxGeometry x="311" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nowaf" value="❌ Sin WAF" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="per">
+          <mxGeometry x="607" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nomfa" value="❌ Sin autenticación multifactor" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="per">
+          <mxGeometry x="903" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nosiem" value="❌ Sin correlación de eventos ni alertas automáticas" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="per">
+          <mxGeometry x="1199" y="45" width="286" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="usr" value="Usuarios y áreas (60 colaboradores, 45 usan sistemas)" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="410" width="490" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ger" value="🟣 Gerencia (3)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="15" y="45" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="com" value="🟢🟣 Comercial y atención (14)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="250" y="45" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="adm" value="🟣 Administración y finanzas (9)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="15" y="125" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mkt" value="🟢🟣 Marketing y publicidad (4)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="250" y="125" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ti" value="🟣 Tecnologías de la información (8)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="15" y="205" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="🟣 Operaciones técnicas (22)" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="usr">
+          <mxGeometry x="250" y="205" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nopol" value="❌ Sin políticas de seguridad formalizadas" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="usr">
+          <mxGeometry x="15" y="285" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="noirp" value="❌ Sin plan de respuesta ante incidentes" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="usr">
+          <mxGeometry x="250" y="285" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lan" value="LAN y Wi-Fi - sede principal" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="410" width="480" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="lanc" value="🟣 LAN corporativa&lt;br&gt;✅ VLAN por áreas" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="lan">
+          <mxGeometry x="15" y="45" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi" value="🟣 Wi-Fi corporativa&lt;br&gt;✅ WPA2" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="lan">
+          <mxGeometry x="245" y="45" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="inv" value="🟣 Wi-Fi de invitados&lt;br&gt;✅ Red separada" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="lan">
+          <mxGeometry x="15" y="125" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="est" value="🟣 Estaciones e impresoras&lt;br&gt;✅ Antivirus básico" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="lan">
+          <mxGeometry x="245" y="125" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cuarto" value="🟣 Cuarto de equipos&lt;br&gt;✅ Puerta con llave" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="lan">
+          <mxGeometry x="15" y="205" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nonac" value="❌ Sin control de acceso a la red ni seguridad de puertos" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="lan">
+          <mxGeometry x="245" y="205" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="noedr" value="❌ Sin EDR" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="lan">
+          <mxGeometry x="15" y="285" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nofis" value="❌ Sin registro de ingreso físico" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="lan">
+          <mxGeometry x="245" y="285" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="srv" value="Servidores, aplicaciones y bases de datos" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="410" width="470" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" value="🟣 Portal de clientes (aplicación web)&lt;br&gt;✅ HTTPS" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="15" y="45" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="🟣 Servidor de aplicaciones: clientes y facturación" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="240" y="45" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bdc" value="🟣 BD de clientes y contratos" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="15" y="125" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bdf" value="🟣 BD de facturación y pagos" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="240" y="125" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dir" value="🟣 Directorio y autenticación&lt;br&gt;✅ Roles por cargo" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="15" y="205" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mon" value="🟣 Servidor de monitoreo&lt;br&gt;✅ Registros centralizados" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="240" y="205" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sec" value="🟣 ✅ Gestor de secretos administrativos" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="srv">
+          <mxGeometry x="15" y="285" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="norest" value="❌ Sin pruebas periódicas de restauración" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="srv">
+          <mxGeometry x="240" y="285" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="suc" value="Sucursal y campo" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="880" width="730" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="lans" value="🟣 LAN de la sucursal" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="suc">
+          <mxGeometry x="15" y="45" width="226" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mov" value="🟣 Teléfonos y tabletas de técnicos" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="suc">
+          <mxGeometry x="251" y="45" width="226" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nomdm" value="❌ Sin gestión de dispositivos móviles" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" vertex="1" parent="suc">
+          <mxGeometry x="488" y="45" width="226" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="acc" value="Red de acceso a abonados" style="swimlane;html=1;whiteSpace=wrap;startSize=30;container=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="880" width="740" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="fibra" value="🟢🟣 Red de fibra óptica" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="acc">
+          <mxGeometry x="15" y="45" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cpe" value="🟢🟣 Equipos en el cliente" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="acc">
+          <mxGeometry x="255" y="45" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" edge="1" parent="1" source="abo" target="net" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="198" y="126" />
+              <mxPoint x="1382" y="126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="web" target="net" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="494" y="126" />
+              <mxPoint x="1382" y="126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="msg" target="net" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="126" />
+              <mxPoint x="1382" y="126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" edge="1" parent="1" source="nube" target="net" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1086" y="126" />
+              <mxPoint x="1382" y="126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="salida a Internet" edge="1" parent="1" source="net" target="fw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1382" y="238" />
+              <mxPoint x="198" y="238" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="fw" target="lanc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="141" y="399" />
+              <mxPoint x="619" y="399" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="fw" target="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="388" />
+              <mxPoint x="1150" y="388" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="acceso" edge="1" parent="1" source="usr" target="lan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.84;exitDx=0;exitDy=0;entryX=0;entryY=0.84;entryDx=0;entryDy=0;verticalAlign=bottom;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="acceso a sistemas" edge="1" parent="1" source="lan" target="srv" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.9;exitDx=0;exitDy=0;entryX=0;entryY=0.9;entryDx=0;entryDy=0;verticalAlign=bottom;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="portal" target="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="app" target="bdc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1353" y="525" />
+              <mxPoint x="1192" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="" edge="1" parent="1" source="app" target="bdf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="enlace cifrado entre sedes ✅" edge="1" parent="1" source="lanc" target="lans" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="485" />
+              <mxPoint x="545" y="866" />
+              <mxPoint x="168" y="866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="datos móviles" edge="1" parent="1" source="mov" target="net" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="404" y="1122" />
+              <mxPoint x="1565" y="1122" />
+              <mxPoint x="1565" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="fw" target="fibra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="22" y="325" />
+              <mxPoint x="22" y="873" />
+              <mxPoint x="930" y="873" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" edge="1" parent="1" source="fibra" target="cpe" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="cpe" target="abo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="1075" />
+              <mxPoint x="9" y="1075" />
+              <mxPoint x="9" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leyenda" value="&lt;b&gt;Leyenda&lt;/b&gt;&lt;br&gt;🟣 Generado &amp;nbsp;&amp;nbsp; 🟢🟣 Mixto &amp;nbsp;&amp;nbsp; 🟢 Público verificado (ningún elemento usa solo esta etiqueta)&lt;br&gt;✅ Control existente en el escenario &amp;nbsp;&amp;nbsp; ❌ Control que NO existe (borde rojo discontinuo)" style="rounded=0;html=1;whiteSpace=wrap;align=left;spacingLeft=10;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1135" width="900" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
