@@ -1,6 +1,7 @@
 # Entrega 1: Fundamentos y riesgos
 
-**Estado:** ⏸️ No iniciada. Falta definir la organización.
+**Estado:** ✅ Documento, evidencias y presentación hechos · ⏸️ firma y video pendientes
+**Caso:** BRITEL, escenario académico hipotético (no son hallazgos sobre la empresa)
 **Calendario propuesto:** semanas 1 a 5 · 10 horas
 
 ## Secciones de la guía
@@ -11,12 +12,18 @@
 | 2. Fundamentos, modelos y estándares | 2.1 a 2.4 | Conceptos, ISO/IEC 27001 y 27002, NIST CSF, medidas físicas y lógicas, tabla de controles |
 | 3. Gestión de riesgos | 3.1 a 3.4 | Amenazas, perfiles de atacante, matriz de riesgos y priorización |
 
-## Evidencias esperadas
+## Archivos
 
-- [ ] Inventario de activos clasificado
-- [ ] Diagrama general del entorno tecnológico
-- [ ] Tabla activo / amenaza / vulnerabilidad / impacto / control
-- [ ] Matriz de riesgos priorizada
+| Para | Archivo |
+|---|---|
+| **Informe final** | [PDF](documento/Informe_Avance_01_Marmolejo.pdf) · [Word](documento/Informe_Avance_01_Marmolejo.docx) |
+| **Presentación** | [PowerPoint](presentacion/Presentacion_Avance_01_Marmolejo.pptx) · [Marp](presentacion/DIAPOSITIVAS_AVANCE_01.md) |
+| Actividad 1 | [Entorno y activos](documento/01_entorno_y_activos.md) |
+| Actividad 2 | [Fundamentos y estándares](documento/02_fundamentos_modelos_estandares.md) |
+| Actividad 3 | [Gestión de riesgos](documento/03_gestion_riesgos.md) |
+| Diagrama general | [Mermaid](evidencias/03_diagrama_general_entorno_inicial.md) · [draw.io](evidencias/03_diagrama_general_entorno_inicial.drawio) · [PNG](evidencias/03_diagrama_general_entorno_inicial.png) |
+| Procedencia de datos | [Registro](evidencias/05_registro_procedencia_datos.md) |
+| Fuentes de trabajo | [Informe en Markdown](documento/INFORME_AVANCE_01.md) · [Plantilla UEA](documento/INFORME_AVANCE_01.docx) |
 
 ## Carpetas
 

@@ -12,15 +12,12 @@ Documento fuente: [guia/Guia_Practicas_01_Seguridad_Informatica.pdf](guia/Guia_P
 
 | Elemento | Estado |
 |---|---|
-| **Organización de trabajo (real o ficticia)** | ⚠️ **SIN DEFINIR.** Todavía no se ha elegido la empresa |
-| Análisis de la guía y hoja de ruta | ✅ Hecho |
-| Actividades 1 a 9 | ⏸️ No iniciadas |
-| Estructura de las 4 entregas | ✅ Creada, sin contenido técnico |
-| Integrantes del equipo (máximo 3) | ❓ Sin registrar |
-| Formato de informe de la UEA | ❓ No está en el proyecto |
+| Organización de trabajo | BRITEL (empresa real) con un **escenario académico hipotético** |
+| Actividades 1 a 3 (entrega 1) | ✅ Informe y presentación hechos · firma y video pendientes |
+| Actividades 4 a 9 | ⏸️ No iniciadas |
 | Fecha exacta de entrega | ❓ Solo se sabe que es al finalizar la semana 16 |
 
-**Bloqueo principal:** sin organización definida no se puede empezar la actividad 1, y las actividades 2 a 8 dependen de ella.
+> Los sistemas, controles, vulnerabilidades, riesgos y cifras internas son supuestos generados para el ejercicio. No han sido confirmados por BRITEL ni provienen de escaneos o pruebas.
 
 ---
 
@@ -208,10 +205,10 @@ Si el curso ya está avanzado, hay que comprimir el calendario según las semana
 
 ### Lista de control
 
-- [ ] **Fase 0:** definir organización, integrantes y formato UEA; confirmar fecha de entrega
-- [ ] **Fase 1:** actividades 1.1 a 1.5
-- [ ] **Fase 2:** actividades 2.1 a 2.4
-- [ ] **Fase 3:** actividades 3.1 a 3.4
+- [x] **Fase 0:** organización y formato UEA definidos
+- [x] **Fase 1:** actividades 1.1 a 1.5
+- [x] **Fase 2:** actividades 2.1 a 2.4
+- [x] **Fase 3:** actividades 3.1 a 3.4
 - [ ] **Fase 4:** actividades 4.1 a 4.7
 - [ ] **Fase 5:** actividades 5.1 a 5.6
 - [ ] **Fase 6:** actividades 6.1 a 6.6
@@ -240,7 +237,7 @@ Las entregas son incrementales. La guía solo menciona una entrega formal (infor
 
 | Entrega | Actividades | Semanas | Horas | Estado |
 |---|---|---|---|---|
-| [1. Fundamentos y riesgos](entregas/entrega-1-fundamentos-riesgos/README.md) | 1, 2 y 3 (fases 0 a 3) | 1-5 | 10 | ⏸️ No iniciada |
+| [1. Fundamentos y riesgos](entregas/entrega-1-fundamentos-riesgos/README.md) | 1, 2 y 3 (fases 0 a 3) | 1-5 | 10 | ✅ Documento y presentación |
 | [2. Seguridad web](entregas/entrega-2-seguridad-web/README.md) | 4, y 7 en su parte web | 6-7 | 5 | ⏸️ No iniciada |
 | [3. Seguridad en bases de datos](entregas/entrega-3-seguridad-bd/README.md) | 5, y 7 en su parte de BD | 8-9 | 4 | ⏸️ No iniciada |
 | [4. Redes LAN/Wi-Fi y propuesta final](entregas/entrega-4-redes-propuesta-final/README.md) | 6, 7, 8 y 9 | 10-16 | 13 | ⏸️ No iniciada |
@@ -263,14 +260,11 @@ Puntos que conviene aclarar o tener presentes:
 
 ---
 
-## 7. Decisiones pendientes
+## 7. Pendientes
 
-1. **¿Con qué organización se trabajará, real o ficticia?** (bloquea el inicio)
-2. ¿El trabajo es individual o en grupo? ¿Quiénes participan?
-3. ¿En qué semana del curso está el proyecto y cuál es la fecha de entrega?
-4. ¿Se dispone de la plantilla de informe de la UEA?
-
-**Criterios para elegir la organización:** que tenga varias áreas, una aplicación web natural, datos personales o financieros, usuarios internos y externos (incluidos invitados en WiFi) y, si es real, acceso autorizado a la información. Una clínica, una cooperativa o una institución educativa cumplen bien estos criterios.
+1. Firmar el informe de la entrega 1.
+2. Preparar el guion y el video.
+3. Confirmar con el docente el uso del nombre de una empresa real con datos supuestos.
 
 ---
 
