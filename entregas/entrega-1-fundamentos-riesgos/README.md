@@ -17,7 +17,7 @@
 | Para | Archivo |
 |---|---|
 | **Informe final** | [PDF](documento/Informe_Avance_01_Marmolejo.pdf) · [Word](documento/Informe_Avance_01_Marmolejo.docx) |
-| **Presentación** | [PowerPoint](presentacion/Presentacion_Avance_01_Marmolejo.pptx) · [Marp](presentacion/DIAPOSITIVAS_AVANCE_01.md) |
+| **Presentación** | [PowerPoint](presentacion/Presentacion_BRITEL_Marmolejo.pptx) · [Marp](presentacion/DIAPOSITIVAS_AVANCE_01.md) |
 | Actividad 1 | [Entorno y activos](documento/01_entorno_y_activos.md) |
 | Actividad 2 | [Fundamentos y estándares](documento/02_fundamentos_modelos_estandares.md) |
 | Actividad 3 | [Gestión de riesgos](documento/03_gestion_riesgos.md) |
